@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthcare Volunteer Support</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Healthcare Support Hub</h1>
+      <p>Register as a volunteer or send a patient support request with a smart summary preview.</p>
+    </header>
+
+    <section class="form-panel">
+      <h2>Support / Volunteer Form</h2>
+      <form id="supportForm">
+        <label>
+          Full Name
+          <input type="text" id="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Age
+          <input type="number" id="age" placeholder="Your age" />
+        </label>
+        <label>
+          Email Address
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Role
+          <select id="role" required>
+            <option value="">Choose one</option>
+            <option value="patient-support">Patient Support</option>
+            <option value="volunteer">Volunteer</option>
+            <option value="contact">General Contact</option>
+          </select>
+        </label>
+        <label>
+          Brief Message
+          <textarea id="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+        </label>
+        <button type="submit">Submit Request</button>
+      </form>
+
+      <div class="ai-box">
+        <h3>Smart Summary + Auto-response Concept</h3>
+        <p>This prototype prepares the volunteer or support team with a quick summary and a role-based auto-response idea.</p>
+        <div id="summary" class="summary">Fill the form and submit to view your smart summary.</div>
+        <div id="autoResponse" class="summary">The role-based auto-response idea will appear here on submit.</div>
+      </div>
+    </section>
+
+    <section class="faq-panel">
+      <h2>Chatbot Concept for FAQs</h2>
+      <div class="chatbot">
+        <div class="chatbot-text">Ask common questions and see instant suggestions.</div>
+        <button id="faqBtn">Show FAQ Suggestion</button>
+        <div id="faqOutput" class="faq-output">Example: "How can I become a volunteer?"</div>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
